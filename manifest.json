@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Web Terminal New Tab",
+  "version": "1.0.0",
+  "description": "Replaces the new tab page with a hosted web terminal.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Web Terminal Settings"
+  }
+}
